@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   html.setAttribute('data-theme', savedTheme);
   updateThemeIcons(savedTheme);
+  updateLogo(savedTheme);
 
   themeToggles.forEach(toggle => {
     toggle.addEventListener('click', () => {
@@ -16,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
       html.setAttribute('data-theme', newTheme);
       localStorage.setItem('theme', newTheme);
       updateThemeIcons(newTheme);
+      updateLogo(newTheme);
     });
   });
 
@@ -25,6 +27,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.querySelectorAll('.theme-icon-dark').forEach(icon => {
       icon.style.display = theme === 'dark' ? 'block' : 'none';
+    });
+  }
+
+  function updateLogo(theme) {
+    document.querySelectorAll('.logo-img').forEach(img => {
+      img.src = theme === 'dark' ? 'assets/images/logo-dark.svg' : 'assets/images/logo.svg';
     });
   }
 

@@ -1,19 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 50" fill="none" aria-label="SafeWatch">
   <defs>
     <style>
-      .shield-stroke { stroke: #0f172a; }
+      .shield-stroke { stroke: #0b1020; }
       .check-stroke { stroke: #16a34a; }
-      .brand-safe { fill: #0f172a; }
+      .brand-safe { fill: #0b1020; }
       .brand-watch { fill: #16a34a; }
-      .brand-tag { fill: #64748b; }
-
-      @media (prefers-color-scheme: dark) {
-        .shield-stroke { stroke: #ffffff; }
-        .check-stroke { stroke: #22c55e; }
-        .brand-safe { fill: #ffffff; }
-        .brand-watch { fill: #22c55e; }
-        .brand-tag { fill: #94a3b8; }
-      }
+      .brand-tag { fill: #334155; font-weight: 800; }
     </style>
   </defs>
 
@@ -41,8 +33,8 @@
   </g>
 
   <!-- ================= TYPOGRAPHY (ZERO OVERLAP GUARANTEED) ================= -->
-  <text x="50" y="30" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.02em">
+  <text x="50" y="27" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.02em">
     <tspan class="brand-safe">Safe</tspan><tspan class="brand-watch">Watch</tspan>
   </text>
-  <text x="51" y="41" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="7" font-weight="700" letter-spacing="0.18em" class="brand-tag">COMMUNITY DEFENSE</text>
+  <text x="51" y="42" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.13em" class="brand-tag">COMMUNITY DEFENSE</text>
 </svg>

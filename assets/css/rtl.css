@@ -98,3 +98,20 @@
 [dir="rtl"] .pagination-arrow i.ph-arrow-left {
   transform: scaleX(-1);
 }
+
+/* Hero split adjustments for RTL */
+[dir="rtl"] .hero-split-content {
+  text-align: right;
+}
+
+[dir="rtl"] .hero-floating-badge {
+  left: auto;
+  right: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  [dir="rtl"] .hero-floating-badge {
+    left: auto;
+    right: 1rem;
+  }
+}
